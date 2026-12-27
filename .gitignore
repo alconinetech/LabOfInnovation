@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env.*.local
+.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Deployment artifacts
+*.zip
+serve.cjs
+
+# Misc
+coverage/
+.cache/
+
+# Local backups and scratch (not app source)
+Claude outputs/
+src.pre-observatory-backup/
+tailwind.config.js.pre-observatory
+space-theme-design-prompt.md
+frontend/.deepfield-backup/
+
+# Raw 4K frame masters (1.5 GB); the site ships the processed f2_*.webp
+frontend/public/frames/frame_*.png
